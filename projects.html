@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects - My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html?id=1">Home</a></li>
+                <li><a href="about.html?user=bio&section=profile">About</a></li>
+                <li><a href="projects.html?category=all&sort=recent" class="active">Projects</a></li>
+                <li><a href="contact.html?form=contact&type=message">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Projects Header -->
+        <section class="projects-header">
+            <h1>My Projects</h1>
+            <p>A collection of my latest and greatest work</p>
+        </section>
+
+        <!-- Filter Buttons -->
+        <section class="filter-section">
+            <h2>Filter by Category</h2>
+            <div class="filter-buttons">
+                <a href="projects.html?category=all" class="filter-btn active">All</a>
+                <a href="projects.html?category=web&filter=true" class="filter-btn">Web Design</a>
+                <a href="projects.html?category=app&filter=true" class="filter-btn">App Development</a>
+                <a href="projects.html?category=brand&filter=true" class="filter-btn">Branding</a>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-grid">
+            <article class="project-card">
+                <figure>
+                    <img src="https://picsum.photos/400/300?random=20" alt="E-commerce Platform">
+                    <figcaption>E-commerce Platform</figcaption>
+                </figure>
+                <div class="project-info">
+                    <h3>E-commerce Platform</h3>
+                    <p>A full-featured e-commerce website with shopping cart, payment integration, and admin dashboard.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                    <a href="projects.html?id=1&view=detailed&expand=true" class="project-link">View Case Study</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <figure>
+                    <img src="https://picsum.photos/400/300?random=21" alt="Mobile App">
+                    <figcaption>Fitness Tracking App</figcaption>
+                </figure>
+                <div class="project-info">
+                    <h3>Fitness Tracking App</h3>
+                    <p>Native mobile application for tracking workouts, nutrition, and personal fitness goals.</p>
+                    <div class="project-tags">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Health API</span>
+                    </div>
+                    <a href="projects.html?id=2&view=detailed&expand=true" class="project-link">View Case Study</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <figure>
+                    <img src="https://picsum.photos/400/300?random=22" alt="Brand Identity">
+                    <figcaption>Brand Redesign</figcaption>
+                </figure>
+                <div class="project-info">
+                    <h3>Brand Redesign</h3>
+                    <p>Complete brand identity redesign including logo, color palette, and brand guidelines.</p>
+                    <div class="project-tags">
+                        <span class="tag">Branding</span>
+                        <span class="tag">Design</span>
+                        <span class="tag">Figma</span>
+                    </div>
+                    <a href="projects.html?id=3&view=detailed&expand=true" class="project-link">View Case Study</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <figure>
+                    <img src="https://picsum.photos/400/300?random=23" alt="SaaS Platform">
+                    <figcaption>SaaS Dashboard</figcaption>
+                </figure>
+                <div class="project-info">
+                    <h3>SaaS Dashboard</h3>
+                    <p>Analytics dashboard for SaaS platform with real-time data visualization and reporting.</p>
+                    <div class="project-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">Chart.js</span>
+                        <span class="tag">API</span>
+                    </div>
+                    <a href="projects.html?id=4&view=detailed&expand=true" class="project-link">View Case Study</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <figure>
+                    <img src="https://picsum.photos/400/300?random=24" alt="Website Redesign">
+                    <figcaption>Corporate Website</figcaption>
+                </figure>
+                <div class="project-info">
+                    <h3>Corporate Website Redesign</h3>
+                    <p>Modern responsive website redesign for corporate client with improved UX and performance.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="projects.html?id=5&view=detailed&expand=true" class="project-link">View Case Study</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <figure>
+                    <img src="https://picsum.photos/400/300?random=25" alt="Social Network">
+                    <figcaption>Social Network</figcaption>
+                </figure>
+                <div class="project-info">
+                    <h3>Social Network Platform</h3>
+                    <p>Full-stack social network with messaging, notifications, and user engagement features.</p>
+                    <div class="project-tags">
+                        <span class="tag">Angular</span>
+                        <span class="tag">WebSocket</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                    <a href="projects.html?id=6&view=detailed&expand=true" class="project-link">View Case Study</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <h2>Have a Project in Mind?</h2>
+            <p>Let's discuss how we can bring your ideas to life</p>
+            <a href="contact.html?source=projects&project=inquiry" class="cta-button-large">Start a Project</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+            <nav class="footer-links">
+                <a href="about.html?footer=true">Privacy Policy</a>
+                <a href="contact.html?source=footer">Terms of Service</a>
+                <a href="contact.html?type=social">Social Media</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
